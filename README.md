@@ -18,3 +18,16 @@ The following page classes are included:
 - CheckoutInfoPage: Handles checkout information.
 - CheckoutOverviewPage: Handles order overview.
 - CheckoutCompletePage: Handles checkout completion.
+
+
+
+## TestNG Test Suites
+
+The framework includes three TestNG suite files:
+
+- testng.xml: Runs the complete test suite.
+- testng-smoke.xml: Runs the smoke tests to verify the critical application functionality.
+- testng-parallel.xml: Runs tests in parallel to validate the framework's parallel execution capability.
+
+The test automation covers login, products, shopping cart, and checkout functionality.
+
