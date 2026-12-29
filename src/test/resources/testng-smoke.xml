@@ -1,0 +1,21 @@
+<suite name="Swag Labs Smoke Suite">
+
+    <listeners>
+        <listener class-name="listeners.FailureListener"/>
+    </listeners>
+
+    <test name="Smoke Tests">
+
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+
+        <packages>
+            <package name="tests"/>
+        </packages>
+
+    </test>
+
+</suite>
